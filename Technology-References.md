@@ -6,7 +6,7 @@
 
 [Yelp](https://www.yelp.com/developers/documentation/v3)
 
-[Google Translate](https://cloud.google.com/translate/docs/)
+[Yandex](https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/)
 
 ## Other Tools
 [JQVMap](https://www.10bestdesign.com/jqvmap/documentation/)
