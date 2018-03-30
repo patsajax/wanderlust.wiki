@@ -1,9 +1,12 @@
-## **CSS Framework: Materialize**
-[Documentation](http://materializecss.com/)
-
-JavaScript link
-<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/js/materialize.min.js"></script>
+## Frameworks
+[Materialize](http://materializecss.com/)
 
 ## APIs
+[Rest Countries](https://restcountries.eu/)
 
+[Yelp](https://www.yelp.com/developers/documentation/v3)
 
+[Google Translate](https://cloud.google.com/translate/docs/)
+
+## Other Tools
+[JQVMap](https://www.10bestdesign.com/jqvmap/documentation/)
