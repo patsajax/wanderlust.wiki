@@ -13,6 +13,6 @@
 ## Other Tools
 [JQVMap](https://www.10bestdesign.com/jqvmap/documentation/)
 
-[Skyscanner](https://partners.skyscanner.net/affiliates/widgets-quick-start/)
-
 [Flagpedia](http://flagpedia.net/)
+
+[Skyscanner](https://partners.skyscanner.net/affiliates/widgets-quick-start/)
